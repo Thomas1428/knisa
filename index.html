@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة الألحان الكنسية | اسمع، احفظ، نزّل</title>
+<meta name="description" content="ابحث عن اللحن الكنسي باسمه، واسمع تسجيله، وشوف مرجعه، واحفظه في حسابك.">
+<meta property="og:title" content="مكتبة الألحان الكنسية">
+<meta property="og:description" content="اللحن بصوته ومرجعه، محفوظ في حسابك.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✝%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--sf:#f6f6f4;--bd:#e2e2dc;--tx:#111;--mu:#666;--ac:#8a2b2b;--acx:#fff;--g1:#000;--g2:#666;--ease:cubic-bezier(.22,1,.36,1)}
+@media(prefers-color-scheme:dark){:root{--bg:#181818;--sf:#1F1F1F;--bd:#313131;--tx:#f2f2f2;--mu:#9b9b9b;--ac:#e08a82;--acx:#181818;--g1:#fff;--g2:#9B9B9B}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Manrope,system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:400}
+.heading-1{font-size:60px;line-height:60px;font-weight:600}
+.heading-2{font-size:48px;line-height:48px;font-weight:600}
+.heading-3{font-size:36px;line-height:40px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px}
+.body-6{font-size:14px;line-height:20px}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-2{font-size:14px;line-height:20px}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+@media(max-width:767px){.heading-1{font-size:36px;line-height:40px}.heading-2{font-size:30px;line-height:36px}.heading-3{font-size:30px;line-height:36px}}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.mu{color:var(--mu)}
+.c{max-width:960px;margin:0 auto;padding:0 16px}
+.sec{padding:80px 0}
+.skip{position:absolute;inset-inline-start:16px;top:-80px;background:var(--ac);color:var(--acx);padding:8px 12px;border-radius:8px}
+.skip:focus{top:16px}
+button,a.btn{font-family:inherit;cursor:pointer;border-radius:8px;padding:8px 12px;border:1px solid var(--ac);background:var(--ac);color:var(--acx);text-decoration:none;display:inline-flex;gap:8px;align-items:center;transition:transform .5s var(--ease),opacity .3s var(--ease),background .3s var(--ease)}
+button:hover,a.btn:hover{transform:translateY(-2px)}
+button:active,a.btn:active{transform:scale(.98)}
+button.o{background:transparent;color:var(--ac)}
+button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+svg.i{width:20px;height:20px;fill:currentColor;flex:none}
+nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:12px;align-items:center;padding:8px 12px;border-radius:16px;border:1px solid var(--bd);background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);white-space:nowrap}
+nav .brand{font-weight:600}
+.hero{padding:160px 0 80px;text-align:center}
+.hero h1{max-width:680px;margin:0 auto 16px;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.sub{max-width:680px;margin:0 auto 24px}
+.proof{margin-top:24px;display:inline-block;border:1px solid var(--bd);border-radius:8px;padding:4px 12px}
+.sr{position:relative}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:16px}
+.card .tag{display:inline-block;border:1px solid var(--bd);border-radius:8px;padding:2px 8px;margin:8px 0}
+.card audio{width:100%;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,textarea{font-family:inherit;font-size:16px;width:100%;padding:8px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.search{position:relative;margin:24px 0 16px}
+.search svg{position:absolute;inset-inline-start:12px;top:12px;color:var(--mu)}
+.search input{padding-inline-start:40px}
+.seg{display:flex;gap:8px;margin-bottom:16px}
+.skel{height:176px;border-radius:16px;background:var(--sf);border:1px solid var(--bd);animation:p 1.4s var(--ease) infinite}
+@keyframes p{50%{opacity:.5}}
+.empty{border:1px dashed var(--bd);border-radius:16px;padding:32px;text-align:center;grid-column:1/-1}
+.err{color:var(--ac);min-height:20px}
+.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:counter(s);display:block;color:var(--ac);font-weight:600;font-size:24px;line-height:32px}
+.tag-sec{padding:96px 0}
+.tag-sec p{max-width:680px;margin:0 auto;text-align:center}
+.w{opacity:.3;transition:opacity .7s var(--ease);display:inline-block;margin-inline:4px}.w.on{opacity:1}
+details{border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:8px;background:var(--sf)}
+summary{cursor:pointer;font-weight:500}details p{margin-top:8px;color:var(--mu)}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.rv.on{opacity:1;transform:none}
+dialog{margin:auto;border:1px solid var(--bd);border-radius:16px;background:var(--bg);color:var(--tx);padding:24px;width:min(92vw,400px)}
+dialog::backdrop{background:#000a}
+dialog input,dialog textarea{margin:4px 0 8px}
+footer{border-top:1px solid var(--bd);padding:32px 0}
+footer .row{justify-content:space-between}
+footer a{color:var(--mu);margin-inline-end:16px;cursor:pointer}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:8px 12px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .3s var(--ease)}#toast.on{opacity:1}
+#admin{display:none;margin-bottom:24px}
+@media(prefers-reduced-motion:reduce){*{transition:opacity .3s!important;animation:none!important}.rv{transform:none}.w{opacity:1}button:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<nav aria-label="التنقل الرئيسي">
+ <span class="brand button-sm">✝ مكتبة الألحان</span>
+ <a class="button-sm" href="#library" style="color:var(--tx);text-decoration:none" aria-current="page">المكتبة</a>
+ <span id="authbox"></span>
+</nav>
+<main id="main">
+<header class="hero"><div class="c">
+ <h1 class="heading-1">كل لحن بصوته ومرجعه، في مكان واحد</h1>
+ <p class="sub body-3 mu">ابحث باسم اللحن، واسمع تسجيله، وشوف مرجعه. سجّل حسابك علشان تحتفظ بألحانك وتنزّلها وقت ما تحتاجها.</p>
+ <a class="btn button-md" href="#library">ابحث عن لحن</a>
+ <div class="proof caption-2" id="proof" aria-live="polite">جاري تحميل المكتبة</div>
+</div></header>
+
+<section class="sec" id="library"><div class="c">
+ <h2 class="heading-3">مكتبة الألحان</h2>
+ <div id="admin" class="card">
+  <h3 class="title-1">إضافة لحن جديد</h3>
+  <form id="addf" novalidate>
+   <input id="f_n" placeholder="اسم اللحن بالعربي *" aria-label="اسم اللحن">
+   <input id="f_c" placeholder="الاسم القبطي أو اليوناني" dir="ltr">
+   <input id="f_o" placeholder="المناسبة (القداس، الأبصلمودية، عيد القيامة…)">
+   <textarea id="f_d" rows="2" placeholder="نبذة عن اللحن"></textarea>
+   <input id="f_r" placeholder="المرجع (الكتاب والصفحة)">
+   <input id="f_f" type="file" accept="audio/*" aria-label="ملف الصوت">
+   <p class="err body-6" id="f_e" role="alert"></p>
+   <button class="button-sm" id="f_b" type="submit">رفع اللحن</button>
+  </form>
+ </div>
+ <div class="search"><svg class="i" viewBox="0 0 256 256" aria-hidden="true"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></svg>
+  <input id="q" type="search" placeholder="اكتب اسم اللحن…" aria-label="بحث"></div>
+ <div class="seg"><button class="button-sm" id="v1">كل الألحان</button><button class="button-sm o" id="v2">ألحاني المحفوظة</button></div>
+ <div class="grid" id="list" aria-live="polite"></div>
+</div></section>
+
+<section class="sec"><div class="c rv">
+ <h2 class="heading-3" style="margin-bottom:24px">ليه تستخدم المكتبة</h2>
+ <div class="grid">
+  <div class="card"><h3 class="title-1">اللحن ومعاه مرجعه</h3><p class="body-6 mu">كل لحن عليه اسمه والمناسبة والكتاب اللي تراجعه فيه، فتحفظه من مصدره.</p></div>
+  <div class="card"><h3 class="title-1">ألحانك محفوظة في حسابك</h3><p class="body-6 mu">اضغط احفظ، وهتلاقي اللحن في قائمتك من أي جهاز تدخل منه.</p></div>
+  <div class="card"><h3 class="title-1">نزّل واسمع في أي وقت</h3><p class="body-6 mu">نزّل التسجيل على جهازك وراجعه حتى لو الإنترنت ضعيف.</p></div>
+ </div>
+</div></section>
+
+<section class="sec"><div class="c rv">
+ <h2 class="heading-3" style="margin-bottom:24px">إزاي تبدأ</h2>
+ <div class="grid steps">
+  <div class="card"><h3 class="title-1">ابحث</h3><p class="body-6 mu">اكتب اسم اللحن بالعربي أو بالقبطي.</p></div>
+  <div class="card"><h3 class="title-1">اسمع وراجع</h3><p class="body-6 mu">شغّل التسجيل وراجع المرجع والشرح.</p></div>
+  <div class="card"><h3 class="title-1">احفظ</h3><p class="body-6 mu">سجّل دخولك واضغط احفظ، وارجع له وقت ما تحتاج.</p></div>
+ </div>
+</div></section>
+
+<section class="tag-sec"><div class="c"><p class="heading-3" id="tg">اللحن اللي تحفظه هو جزء من صلاتك. اجمعه في مكان واحد، واسمعه كل ما احتجت له.</p></div></section>
+
+<section class="sec"><div class="c rv">
+ <h2 class="heading-3" style="margin-bottom:24px">أسئلة شائعة</h2>
+ <details><summary>هل لازم أسجل حساب علشان أسمع؟</summary><p>لا. البحث والاستماع مفتوحين للجميع. الحساب مطلوب للحفظ والتنزيل.</p></details>
+ <details><summary>إزاي أحفظ لحن؟</summary><p>سجّل دخولك، واضغط زر احفظ على اللحن. هتلاقيه في تبويب ألحاني المحفوظة.</p></details>
+ <details><summary>أقدر أنزّل اللحن؟</summary><p>أيوه، زر التنزيل بيظهر على الألحان المحفوظة في حسابك.</p></details>
+ <details><summary>من فين المراجع؟</summary><p>المرجع مكتوب تحت كل لحن، وهو اللي أضافه مسؤول المكتبة وقت رفع اللحن.</p></details>
+ <details><summary>مش لاقي اللحن اللي بدور عليه</summary><p>المكتبة بتتوسع باستمرار. جرّب كتابة الاسم بطريقة تانية، أو الاسم القبطي.</p></details>
+ <details><summary>بياناتي محفوظة إزاي؟</summary><p>بنحفظ بريدك وقائمة ألحانك بس، وكلمة السر بتتخزن مشفّرة.</p></details>
+</div></section>
+
+<section class="sec" style="text-align:center"><div class="c rv">
+ <h2 class="heading-3" style="margin-bottom:24px">ابدأ بحفظ أول لحن</h2>
+ <a class="btn button-md" href="#library">ابحث عن لحن</a>
+</div></section>
+</main>
+
+<footer><div class="c"><div class="row"><span class="caption-2 mu">مكتبة الألحان الكنسية</span>
+ <span><a id="lp" class="caption-2" role="button" tabindex="0">سياسة الخصوصية</a><a id="lt" class="caption-2" role="button" tabindex="0">الشروط</a></span></div></div></footer>
+
+<dialog id="dg"><h2 class="heading-5" id="dt" style="margin-bottom:12px">تسجيل الدخول</h2>
+ <form id="af" novalidate>
+  <input id="em" type="email" placeholder="البريد الإلكتروني" autocomplete="email" aria-label="البريد">
+  <input id="pw" type="password" placeholder="كلمة السر" autocomplete="current-password" aria-label="كلمة السر">
+  <p class="err body-6" id="ae" role="alert"></p>
+  <div class="row"><button class="button-sm" id="ab" type="submit">دخول</button><button class="button-sm o" id="as" type="button">إنشاء حساب جديد</button><button class="button-sm o" id="ac" type="button">إلغاء</button></div>
+ </form></dialog>
+<dialog id="dl"><h2 class="heading-5" id="dlt" style="margin-bottom:12px"></h2><p class="body-6 mu" style="margin-bottom:16px">{{النص القانوني: يضيفه صاحب الموقع}}</p><button class="button-sm" id="dlc">إغلاق</button></dialog>
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+// ===== إعدادات: غيّر القيم دي (Supabase > Project Settings > API) =====
+const CFG={url:"YOUR_SUPABASE_URL",key:"YOUR_SUPABASE_ANON_KEY",admin:"ADMIN_EMAIL"};
+// =====================================================================
+const $=id=>document.getElementById(id);
+const h=(t,a={},...k)=>{const e=document.createElement(t);for(const[x,v]of Object.entries(a)){x==="class"?e.className=v:x.startsWith("on")?e[x]=v:e.setAttribute(x,v)}k.flat().forEach(c=>e.append(c));return e};
+const IC={dl:"M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z",
+ hr:"M178,40c-20.65,0-38.73,8.88-50,23.89C116.73,48.88,98.65,40,78,40a62.07,62.07,0,0,0-62,62c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,228.66,240,172,240,102A62.07,62.07,0,0,0,178,40ZM128,214.8C109.74,204.16,32,155.69,32,102A46.06,46.06,0,0,1,78,56c19.45,0,35.78,10.36,42.6,27a8,8,0,0,0,14.8,0c6.82-16.67,23.15-27,42.6-27a46.06,46.06,0,0,1,46,46C224,155.61,146.24,204.15,128,214.8Z"};
+const icon=p=>{const s=document.createElementNS("http://www.w3.org/2000/svg","svg");s.setAttribute("viewBox","0 0 256 256");s.setAttribute("class","i");s.setAttribute("aria-hidden","true");const q=document.createElementNS("http://www.w3.org/2000/svg","path");q.setAttribute("d",p);s.append(q);return s};
+const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),3000)};
+let sb=null,hymns=[],saved=new Set(),user=null,view="all",loaded=false,mode="in";
+const isAdmin=()=>user&&user.email===CFG.admin;
+const pub=p=>sb.storage.from("hymns").getPublicUrl(p).data.publicUrl;
+
+function authUI(){const b=$("authbox");b.textContent="";
+ if(user){b.append(h("button",{class:"button-sm o",onclick:async()=>{await sb.auth.signOut()}},"خروج"))}
+ else b.append(h("button",{class:"button-sm",onclick:()=>openAuth("in")},"دخول"));}
+function openAuth(m){mode=m;$("dt").textContent=m==="in"?"تسجيل الدخول":"إنشاء حساب";$("ab").textContent=m==="in"?"دخول":"إنشاء الحساب";$("as").textContent=m==="in"?"إنشاء حساب جديد":"عندي حساب";$("ae").textContent="";$("dg").showModal()}
+
+function render(){
+ $("admin").style.display=isAdmin()?"block":"none";
+ $("v1").className="button-sm"+(view==="all"?"":" o");$("v2").className="button-sm"+(view==="mine"?"":" o");
+ const L=$("list");L.textContent="";
+ if(!loaded){for(let i=0;i<3;i++)L.append(h("div",{class:"skel"}));return}
+ if(view==="mine"&&!user){L.append(h("div",{class:"empty"},h("p",{class:"body-3"},"سجّل دخولك علشان تشوف ألحانك المحفوظة."),h("button",{class:"button-sm",style:"margin-top:12px",onclick:()=>openAuth("in")},"دخول")));return}
+ const q=$("q").value.trim().toLowerCase();
+ const items=hymns.filter(x=>(view==="all"||saved.has(x.id))&&(!q||[x.name_ar,x.name_cop,x.occasion].join(" ").toLowerCase().includes(q)));
+ if(!items.length){L.append(h("div",{class:"empty"},h("p",{class:"body-3"},view==="mine"?"لسه ما حفظتش ألحان. ابحث عن لحن واضغط احفظ.":q?"مفيش لحن بالاسم ده. جرّب اسم تاني.":"المكتبة لسه فاضية. ارجع قريب.")));return}
+ items.forEach(x=>{const on=saved.has(x.id);
+  const sv=h("button",{class:"button-sm"+(on?" o":""),onclick:()=>toggle(x)},icon(IC.hr),on?"محفوظ":"احفظ");
+  const row=h("div",{class:"row"},sv);
+  if(on)row.append(h("button",{class:"button-sm o",onclick:()=>dl(x)},icon(IC.dl),"تنزيل"));
+  if(isAdmin())row.append(h("button",{class:"button-sm o",onclick:()=>del(x)},"حذف"));
+  L.append(h("article",{class:"card"},h("h3",{class:"title-1"},x.name_ar),
+   x.name_cop?h("p",{class:"caption-2 mu",dir:"ltr",style:"text-align:right"},x.name_cop):"",
+   x.occasion?h("span",{class:"tag caption-4"},x.occasion):"",
+   x.description?h("p",{class:"body-6 mu"},x.description):"",
+   x.reference?h("p",{class:"caption-2"},"المرجع: "+x.reference):"",
+   h("audio",{controls:"",preload:"none",src:pub(x.audio_path)}),row));});
+}
+async function loadHymns(){try{const{data,error}=await sb.from("hymns").select("*").order("name_ar");if(error)throw error;hymns=data}catch(e){toast("تعذر تحميل الألحان. حدّث الصفحة.");hymns=[]}
+ loaded=true;$("proof").textContent=hymns.length?hymns.length+" لحن في المكتبة":"المكتبة جاهزة لاستقبال الألحان";render()}
+async function loadSaved(){saved=new Set();if(user){const{data}=await sb.from("saved").select("hymn_id").eq("user_id",user.id);(data||[]).forEach(r=>saved.add(r.hymn_id))}render()}
+async function toggle(x){if(!user)return openAuth("in");
+ const on=saved.has(x.id);const{error}=on?await sb.from("saved").delete().eq("hymn_id",x.id).eq("user_id",user.id):await sb.from("saved").insert({user_id:user.id,hymn_id:x.id});
+ if(error)return toast("تعذر الحفظ. حاول مرة أخرى.");on?saved.delete(x.id):saved.add(x.id);render();toast(on?"اتشال من ألحانك":"اتحفظ في ألحانك")}
+async function dl(x){try{const b=await(await fetch(pub(x.audio_path))).blob();const a=h("a",{href:URL.createObjectURL(b),download:x.name_ar+"."+x.audio_path.split(".").pop()});document.body.append(a);a.click();a.remove()}catch(e){toast("تعذر التنزيل. حاول مرة أخرى.")}}
+async function del(x){if(!confirm("حذف لحن "+x.name_ar+"؟"))return;await sb.storage.from("hymns").remove([x.audio_path]);const{error}=await sb.from("hymns").delete().eq("id",x.id);error?toast("تعذر الحذف."):loadHymns()}
+
+$("af").onsubmit=async e=>{e.preventDefault();const em=$("em").value.trim(),pw=$("pw").value,er=$("ae");
+ if(!/^\S+@\S+\.\S+$/.test(em))return er.textContent="اكتب بريد إلكتروني صحيح.";
+ if(pw.length<6)return er.textContent="كلمة السر لازم تكون ٦ حروف على الأقل.";
+ $("ab").disabled=true;
+ const r=mode==="in"?await sb.auth.signInWithPassword({email:em,password:pw}):await sb.auth.signUp({email:em,password:pw});
+ $("ab").disabled=false;
+ if(r.error)return er.textContent=mode==="in"?"البريد أو كلمة السر غير صحيحة.":"تعذر إنشاء الحساب: "+r.error.message;
+ if(mode==="up"&&!r.data.session){er.textContent="";$("dg").close();return toast("اتبعتلك رسالة تأكيد على بريدك. أكّده وبعدين ادخل.")}
+ $("dg").close();toast("أهلاً بيك")};
+$("as").onclick=()=>openAuth(mode==="in"?"up":"in");$("ac").onclick=()=>$("dg").close();
+$("addf").onsubmit=async e=>{e.preventDefault();const f=$("f_f").files[0],er=$("f_e");er.textContent="";
+ if(!$("f_n").value.trim())return er.textContent="اكتب اسم اللحن.";
+ if(!f)return er.textContent="اختار ملف الصوت.";
+ if(f.size>50*1024*1024)return er.textContent="الملف أكبر من 50 ميجا. صغّره وجرّب تاني.";
+ $("f_b").disabled=true;
+ try{const ext=(f.name.split(".").pop()||"mp3").toLowerCase().replace(/[^a-z0-9]/g,""),path=Date.now()+"_"+Math.random().toString(36).slice(2,8)+"."+ext;
+  let r=await sb.storage.from("hymns").upload(path,f,{contentType:f.type});if(r.error)throw r.error;
+  r=await sb.from("hymns").insert({name_ar:$("f_n").value.trim(),name_cop:$("f_c").value.trim(),occasion:$("f_o").value.trim(),description:$("f_d").value.trim(),reference:$("f_r").value.trim(),audio_path:path});if(r.error)throw r.error;
+  $("addf").reset();toast("اتضاف اللحن");loadHymns()}catch(x){er.textContent="فشل الرفع: "+(x.message||"حاول مرة أخرى.")}
+ $("f_b").disabled=false};
+$("q").oninput=render;$("v1").onclick=()=>{view="all";render()};$("v2").onclick=()=>{view="mine";render()};
+const legal=t=>()=>{$("dlt").textContent=t;$("dl").showModal()};$("lp").onclick=legal("سياسة الخصوصية");$("lt").onclick=legal("الشروط");$("dlc").onclick=()=>$("dl").close();
+[$("lp"),$("lt")].forEach(a=>a.onkeydown=e=>{if(e.key==="Enter")a.click()});
+
+// scroll reveals + tagline word by word
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const tg=$("tg"),words=tg.textContent.split(" ");tg.textContent="";words.forEach(w=>tg.append(h("span",{class:"w"+(rm?" on":"")},w)," "));
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("on");io.unobserve(en.target)}}),{rootMargin:"0px 0px -15% 0px"});
+document.querySelectorAll(".rv").forEach(n=>io.observe(n));
+if(!rm){const wi=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const i=[...tg.querySelectorAll(".w")].indexOf(en.target);setTimeout(()=>en.target.classList.add("on"),(i%6)*60);wi.unobserve(en.target)}}),{rootMargin:"0px 0px -35% 0px"});tg.querySelectorAll(".w").forEach(n=>wi.observe(n))}
+
+// start
+authUI();render();
+if(CFG.url.startsWith("YOUR")){$("proof").textContent="الموقع محتاج ربط Supabase. راجع ملف README.";loaded=true;render()}
+else{sb=supabase.createClient(CFG.url,CFG.key);
+ sb.auth.onAuthStateChange((_,s)=>{user=s?s.user:null;authUI();loadSaved()});
+ loadHymns()}
+</script>
+</body>
+</html>
